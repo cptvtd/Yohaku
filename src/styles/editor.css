@@ -1,0 +1,194 @@
+/* Yohaku (余白) — Substack-style Editorial Writing Studio styles */
+
+.yohaku-editor-shell {
+  max-width: var(--editor-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.yohaku-prose.ProseMirror {
+  font-family: var(--font-prose);
+  color: var(--text-primary);
+  outline: none;
+  min-height: 52dvh;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  caret-color: var(--accent);
+}
+
+/* Font size scale (Settings: sm | md | lg) */
+.yohaku-prose-size-sm.ProseMirror {
+  font-size: 16px;
+}
+.yohaku-prose-size-md.ProseMirror {
+  font-size: 16px;
+}
+.yohaku-prose-size-lg.ProseMirror {
+  font-size: 18px;
+}
+
+@media (min-width: 768px) {
+  .yohaku-prose-size-sm.ProseMirror {
+    font-size: 17px;
+  }
+  .yohaku-prose-size-md.ProseMirror {
+    font-size: 18px;
+  }
+  .yohaku-prose-size-lg.ProseMirror {
+    font-size: 20px;
+  }
+}
+
+/* Mode line-height & paragraph rhythm */
+.yohaku-mode-essay.ProseMirror,
+.yohaku-mode-prose_poem.ProseMirror {
+  line-height: var(--editor-line-height-essay);
+}
+
+.yohaku-mode-essay.ProseMirror > p,
+.yohaku-mode-prose_poem.ProseMirror > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+}
+
+/* Mode Esai / Prosa Puisi dengan indentasi paragraf (toggle Tab) */
+.yohaku-indented.ProseMirror > p {
+  text-indent: 2em;
+  margin-bottom: 0.7em;
+}
+
+.yohaku-indented.ProseMirror > h2 + p,
+.yohaku-indented.ProseMirror > h3 + p,
+.yohaku-indented.ProseMirror > hr + p,
+.yohaku-indented.ProseMirror > blockquote + p {
+  text-indent: 0;
+}
+
+/* Mode Puisi & Lirik: baris rapat dalam bait, jeda jelas antar bait */
+.yohaku-mode-poem.ProseMirror,
+.yohaku-mode-lyrics.ProseMirror {
+  line-height: var(--editor-line-height-poem);
+}
+
+.yohaku-mode-poem.ProseMirror > p,
+.yohaku-mode-lyrics.ProseMirror > p {
+  margin-top: 0;
+  margin-bottom: 1.35em;
+}
+
+/* Typography hierarchy */
+.yohaku-prose.ProseMirror h2 {
+  font-family: var(--font-prose);
+  font-size: 1.5em;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin-top: 1.8em;
+  margin-bottom: 0.55em;
+  color: var(--text-primary);
+}
+
+.yohaku-prose.ProseMirror h3 {
+  font-family: var(--font-prose);
+  font-size: 1.2em;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 1.4em;
+  margin-bottom: 0.45em;
+  color: var(--text-primary);
+}
+
+.yohaku-prose.ProseMirror blockquote {
+  border-left: 2.5px solid var(--accent);
+  margin: 1.4em 0;
+  padding: 0.15em 0 0.15em 1.2em;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.yohaku-prose.ProseMirror blockquote p {
+  margin-bottom: 0.5em;
+}
+
+.yohaku-prose.ProseMirror blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.yohaku-prose.ProseMirror hr {
+  border: none;
+  border-top: 1px solid var(--border-strong);
+  width: 36%;
+  margin: 2.2em auto;
+}
+
+.yohaku-prose.ProseMirror ul,
+.yohaku-prose.ProseMirror ol {
+  padding-left: 1.4em;
+  margin-bottom: 1.15em;
+}
+
+.yohaku-prose.ProseMirror ul {
+  list-style-type: disc;
+}
+
+.yohaku-prose.ProseMirror ol {
+  list-style-type: decimal;
+}
+
+.yohaku-prose.ProseMirror strong {
+  font-weight: 600;
+}
+
+.yohaku-prose.ProseMirror em {
+  font-style: italic;
+}
+
+/* Placeholder styling */
+.yohaku-prose.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: var(--text-tertiary);
+  pointer-events: none;
+  height: 0;
+  font-style: italic;
+}
+
+/* Syllable badge decoration (non-destructive overlay inside Puisi & Lirik) */
+.yohaku-syllable-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.75rem;
+  height: 1.25rem;
+  margin-left: 0.55rem;
+  padding: 0 0.35rem;
+  border-radius: 9999px;
+  background-color: var(--bg-surface-muted);
+  color: var(--text-tertiary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  vertical-align: middle;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Title & Subtitle seamless serif inputs */
+.yohaku-title-input,
+.yohaku-subtitle-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  resize: none;
+  overflow: hidden;
+  padding: 0;
+  font-family: var(--font-prose);
+}
+
+.yohaku-title-input::placeholder,
+.yohaku-subtitle-input::placeholder {
+  color: var(--text-tertiary);
+  opacity: 0.72;
+}

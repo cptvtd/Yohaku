@@ -1,0 +1,95 @@
+/* Yohaku (余白) — Design Tokens (Washi / Warm Paper & Sumi Night) */
+
+:root,
+[data-theme='warm'] {
+  /* Color Palette: Washi / Warm Paper (Light) */
+  --bg-canvas: #f5f1ea;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #efeae1;
+  --bg-nav-dark: #1b1a18;
+  --bg-nav-dark-elevated: #282623;
+
+  --text-primary: #1c1b18;
+  --text-secondary: #6f6a61;
+  --text-tertiary: #969086;
+  --text-on-dark: #f5f1ea;
+  --text-on-dark-muted: #a6a095;
+
+  --border-subtle: #e6e0d6;
+  --border-strong: #d6cec0;
+
+  /* Accent: Warm Coral / Terracotta */
+  --accent: #f28c5c;
+  --accent-hover: #e57a47;
+  --accent-soft: #fce8dd;
+  --accent-text: #bd5b2c;
+
+  /* Semantic */
+  --danger: #b53d35;
+  --danger-soft: #f9e5e3;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(28, 27, 24, 0.04), 0 6px 20px rgba(28, 27, 24, 0.03);
+  --shadow-nav: 0 14px 36px rgba(28, 27, 24, 0.24), 0 2px 8px rgba(28, 27, 24, 0.14);
+  --shadow-accent: 0 6px 18px rgba(242, 140, 92, 0.36);
+
+  color-scheme: light;
+}
+
+[data-theme='sumi'] {
+  /* Color Palette: Sumi Night (Dark) */
+  --bg-canvas: #121211;
+  --bg-surface: #1b1a18;
+  --bg-surface-muted: #242220;
+  --bg-nav-dark: #0c0c0b;
+  --bg-nav-dark-elevated: #1c1b19;
+
+  --text-primary: #efece6;
+  --text-secondary: #9a948a;
+  --text-tertiary: #6e6961;
+  --text-on-dark: #efece6;
+  --text-on-dark-muted: #8f897f;
+
+  --border-subtle: #2b2926;
+  --border-strong: #3b3833;
+
+  /* Accent: Warm Coral / Terracotta */
+  --accent: #f28c5c;
+  --accent-hover: #f59e74;
+  --accent-soft: #2e2019;
+  --accent-text: #f7a882;
+
+  /* Semantic */
+  --danger: #d96b62;
+  --danger-soft: #311d1b;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 8px 24px rgba(0, 0, 0, 0.2);
+  --shadow-nav: 0 16px 40px rgba(0, 0, 0, 0.52), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-accent: 0 6px 20px rgba(242, 140, 92, 0.32);
+
+  color-scheme: dark;
+}
+
+:root {
+  /* Typography */
+  --font-prose: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --editor-max-width: 680px;
+  --sidebar-width: 260px;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+
+  /* Editor Scale */
+  --editor-font-size-desktop: 18px;
+  --editor-font-size-mobile: 16px;
+  --editor-line-height-essay: 1.85;
+  --editor-line-height-poem: 1.65;
+
+  /* Motion */
+  --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-smooth: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
